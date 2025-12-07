@@ -13,6 +13,6 @@ To run this project you will need:
 
 - JDK 24  
 - Maven 3.x  
-- A modern web browser (Chrome, Edge, Firefox, etc.)
+- A modern web browser 
 
 ---
